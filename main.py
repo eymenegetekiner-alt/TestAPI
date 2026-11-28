@@ -11,7 +11,7 @@ from pydantic import BaseModel
 
 app = FastAPI(title="Universal WiFi Device Panel")
 
-ADMIN_TOKEN = os.getenv("ADMIN_TOKEN", "change-this-token")
+ADMIN_TOKEN = os.getenv("ADMIN_TOKEN", "admin123")
 clients = {}
 
 class RegisterData(BaseModel):
